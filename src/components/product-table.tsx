@@ -37,8 +37,8 @@ export function ProductTable({ products }: ProductTableProps) {
                 <TableRow>
                   <TableHead className="w-[200px] font-semibold">Nombre</TableHead>
                   <TableHead className="font-semibold">Descripción</TableHead>
-                  <TableHead className="text-right w-[120px] font-semibold">Precio</TableHead>
-                  <TableHead className="text-right w-[120px] font-semibold">Existencias</TableHead>
+                  <TableHead className="text-right w-[120px] font-semibold">Precio (USD)</TableHead>
+                  <TableHead className="text-right w-[120px] font-semibold">Existencias (unidades)</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
