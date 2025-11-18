@@ -38,7 +38,7 @@ export function UserProfile({ user }: UserProfileProps) {
     <Card className="shadow-lg">
       <CardHeader className="flex flex-col items-center text-center">
         <Avatar className="h-24 w-24 mb-4">
-          <AvatarImage src={`https://i.pravatar.cc/150?u=${user.id}`} alt={user.name} />
+          <AvatarImage src="https://picsum.photos/seed/man/150/150" alt={user.name} data-ai-hint="man portrait" />
           <AvatarFallback>{getInitials(user.name)}</AvatarFallback>
         </Avatar>
         <CardTitle className="text-2xl">{user.name}</CardTitle>
